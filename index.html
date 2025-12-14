@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormFit AI - Train Smarter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="home-screen" class="screen active">
+        <div class="header">
+            <h1 class="app-name">FormFit AI</h1>
+            <p class="subtitle">Train smarter with AI vision</p>
+        </div>
+
+        <div class="center-buttons">
+            <button id="start-camera-btn" class="main-btn camera-btn">
+                <span class="icon">📷</span> Start Camera Workout
+            </button>
+            <button class="main-btn">
+                <span class="icon">📊</span> Workout Analysis
+            </button>
+            <button class="main-btn">
+                <span class="icon">🧠</span> AI Coach Tips
+            </button>
+            <button class="main-btn">
+                <span class="icon">🧾</span> Workout History
+            </button>
+        </div>
+    </div>
+
+    <div id="camera-screen" class="screen">
+        <div class="camera-feed-placeholder">
+            <p>Live Camera Feed & AI Skeleton Overlay</p>
+            <p> (Requires MediaPipe/TensorFlow.js in a full build)</p>
+        </div>
+
+        <div class="exercise-display">
+            Exercise detected: **Push-ups**
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">Reps: <span id="stat-reps">0</span></div>
+            <div class="stat-item">Sets: <span id="stat-sets">0</span></div>
+            <div class="stat-item">Tempo: <span id="stat-tempo">0.0 sec/rep</span></div>
+            <div class="stat-item form-score-item">Form Score: <span id="stat-form-score">100%</span></div>
+        </div>
+
+        <button id="stop-camera-btn" class="stop-btn">STOP</button>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="#" class="nav-item active" data-screen="home-screen">Home</a>
+        <a href="#" class="nav-item" data-screen="camera-screen">Camera</a>
+        <a href="#" class="nav-item">Progress</a>
+        <a href="#" class="nav-item">Profile</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
